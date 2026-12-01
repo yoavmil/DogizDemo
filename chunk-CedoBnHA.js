@@ -1,0 +1,1 @@
+function f(n,e,t){let r=Math.cos(t),o=Math.sin(t);return{x:n*o-e*r,z:-n*r-e*o}}function b(n,e){let t=(e-n)%(Math.PI*2);return t>Math.PI&&(t-=Math.PI*2),t<-Math.PI&&(t+=Math.PI*2),t}function m(n,e,t,r){let o=r[0],a=1/0;for(let i of r){let u=n.speedOf(i)*e;if(u<=0)continue;let c=Math.abs(Math.log(t/u));c<a&&(a=c,o=i)}return o}export{f as n,m as r,b as t};

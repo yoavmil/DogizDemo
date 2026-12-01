@@ -1,0 +1,1 @@
+function l(n){let e=n.heightM,r=[e.maleIdeal,e.femaleIdeal].filter(a=>a!==void 0);if(r.length)return r.reduce((a,i)=>a+i,0)/r.length;if(e.min!==void 0&&e.max!==void 0)return(e.min+e.max)/2;let t=e.min??e.max;if(t===void 0)throw new Error(`No height in a ${n.appliesTo} record`);return t}function o(n){return n.weightKg?(n.weightKg.min+n.weightKg.max)/2:null}export{o as n,l as t};
