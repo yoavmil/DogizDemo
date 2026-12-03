@@ -1,0 +1,1 @@
+function n(t,r=`nearest`){let o=r===`up`?Math.ceil(t-1e-9):r===`down`?Math.floor(t):Math.round(t),a=Math.max(0,o);return`${Math.floor(a/60)}:${String(a%60).padStart(2,`0`)}`}export{n as t};
