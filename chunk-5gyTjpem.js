@@ -1,4 +1,4 @@
-import{I as Ut,O as Pe,W as _r,k as Pn,lt as mt}from"./chunk-C22u2TEB.js";var b=`
+import{I as Ut,O as Pe,W as _r,k as Pn,lt as mt}from"./chunk-Bl7027wR.js";var b=`
 attribute float aLife;
 attribute vec3 aColor;
 uniform float uScale;
